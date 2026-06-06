@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="BusinessRegistryDefinition" format=3 uid="uid://bjw5ql77x0wsw"]
+
+[ext_resource type="Script" uid="uid://c0rfhtk53fm7i" path="res://businesses/definitions/business_definition.gd" id="1_sfeeq"]
+[ext_resource type="Resource" uid="uid://bhrm0odqx2hge" path="res://content/businesses/bakery.tres" id="2_7lhtt"]
+[ext_resource type="Script" uid="uid://c22qqdjicqwh1" path="res://businesses/definitions/business_registry_definition.gd" id="2_h4cib"]
+
+[resource]
+script = ExtResource("2_h4cib")
+definitions = Array[ExtResource("1_sfeeq")]([ExtResource("2_7lhtt")])
+metadata/_custom_type_script = "uid://c22qqdjicqwh1"

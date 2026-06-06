@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="BusinessDefinition" format=3 uid="uid://bhrm0odqx2hge"]
+
+[ext_resource type="Script" uid="uid://c0rfhtk53fm7i" path="res://businesses/definitions/business_definition.gd" id="1_85u6e"]
+
+[resource]
+script = ExtResource("1_85u6e")
+id = "bakery"
+name = "Bakery"
+description = "A place to create and sell baked goods."
+base_cost = 15000
+metadata/_custom_type_script = "uid://c0rfhtk53fm7i"
