@@ -13,6 +13,10 @@ config_version=5
 config/name="Idle Business"
 config/features=PackedStringArray("4.6", "Mobile")
 
+[autoload]
+
+GlobalLogger="*uid://tydvikfpswtb"
+
 [file_customization]
 
 folder_colors={
